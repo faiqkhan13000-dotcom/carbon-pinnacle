@@ -27,7 +27,7 @@ export default function FAQsPage() {
           </h1>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
             Everything you need to know about PPN 006 compliance, SECR reporting, carbon
-            footprints, and working with our team. Can't find your answer?{" "}
+            footprints, and working with our team. Can&apos;t find your answer?{" "}
             <Link href="/contact" className="text-emerald-600 font-medium hover:underline">
               Just ask us directly.
             </Link>
@@ -49,7 +49,7 @@ export default function FAQsPage() {
             Still Have Questions?
           </h2>
           <p className="text-emerald-100 text-lg mb-10 max-w-xl mx-auto">
-            Our team is happy to answer any questions that aren't covered here. Get in touch — we
+            Our team is happy to answer any questions that aren&apos;t covered here. Get in touch — we
             respond to all enquiries within one business day.
           </p>
           <Link

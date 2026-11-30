@@ -106,7 +106,7 @@ export default function AboutPage() {
             <p>
               The options were too often the same: expensive generalist consultants who treated
               carbon as an afterthought, or dense software platforms that demanded sustainability
-              expertise the client simply didn't have. Neither served the businesses that needed
+              expertise the client simply didn&apos;t have. Neither served the businesses that needed
               help most.
             </p>
             <p>

@@ -13,6 +13,11 @@ CREATE TABLE IF NOT EXISTS inquiries (
       'PPN_006',
       'SECR',
       'CARBON_FOOTPRINT',
+      'CARBON_REDUCTION_PLAN',
+      'SCOPE_3',
+      'EMBODIED_CARBON',
+      'LCA',
+      'CONSULTATION_CALL',
       'CONSULTANCY',
       'ONGOING_MANAGEMENT',
       'OTHER'
@@ -23,6 +28,15 @@ CREATE TABLE IF NOT EXISTS inquiries (
   specific_requirements TEXT,
   created_at           TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+
+-- Migration script for existing tables if needed:
+-- ALTER TABLE inquiries DROP CONSTRAINT IF EXISTS inquiries_service_interested_check;
+-- ALTER TABLE inquiries ADD CONSTRAINT inquiries_service_interested_check CHECK (
+--   service_interested IN (
+--     'PPN_006', 'SECR', 'CARBON_FOOTPRINT', 'CARBON_REDUCTION_PLAN', 'SCOPE_3',
+--     'EMBODIED_CARBON', 'LCA', 'CONSULTATION_CALL', 'CONSULTANCY', 'ONGOING_MANAGEMENT', 'OTHER'
+--   )
+-- );
 
 CREATE INDEX IF NOT EXISTS idx_inquiries_email ON inquiries (email);
 CREATE INDEX IF NOT EXISTS idx_inquiries_service ON inquiries (service_interested);

@@ -177,9 +177,9 @@ export default function HowItWorksPage() {
       {/* What You'll Need to Provide */}
       <section className="bg-gray-50 py-20 px-6 border-t border-gray-100">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl font-bold text-gray-900 mb-3">What You'll Need to Provide</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-3">What You&apos;ll Need to Provide</h2>
           <p className="text-gray-600 mb-10 text-lg">
-            Don't worry — we'll guide you through exactly what to gather. Here's a general
+            Don&apos;t worry — we&apos;ll guide you through exactly what to gather. Here&apos;s a general
             overview of the data we typically need:
           </p>
           <div className="bg-white rounded-2xl border border-gray-200 p-8 shadow-sm">
@@ -197,7 +197,7 @@ export default function HowItWorksPage() {
               ))}
             </ul>
             <p className="mt-6 text-sm text-gray-500 border-t border-gray-100 pt-4">
-              If you're missing some of these, that's okay. We work with what you have and document
+              If you&apos;re missing some of these, that&apos;s okay. We work with what you have and document
               any gaps transparently.
             </p>
           </div>
@@ -236,7 +236,7 @@ export default function HowItWorksPage() {
             Start the Process Today
           </h2>
           <p className="text-emerald-100 text-lg mb-10 max-w-xl mx-auto">
-            Book your free 30-minute consultation and we'll explain exactly how we can help — with
+            Book your free 30-minute consultation and we&apos;ll explain exactly how we can help — with
             no obligation and no sales pressure.
           </p>
           <Link

@@ -6,6 +6,10 @@ type ServiceOption =
   | "PPN_006"
   | "SECR"
   | "CARBON_FOOTPRINT"
+  | "CARBON_REDUCTION_PLAN"
+  | "SCOPE_3"
+  | "EMBODIED_CARBON"
+  | "LCA"
   | "CONSULTANCY"
   | "ONGOING_MANAGEMENT"
   | "OTHER";
@@ -31,10 +35,28 @@ interface FormErrors {
 
 const serviceItems: { id: ServiceOption; label: string; badge: string; desc: string }[] = [
   {
+    id: "CARBON_FOOTPRINT",
+    label: "Business Carbon Footprint Assessment",
+    badge: "Scopes 1, 2 & 3",
+    desc: "Full baseline emissions measurement & GHG accounting",
+  },
+  {
+    id: "CARBON_REDUCTION_PLAN",
+    label: "Carbon Reduction Plan",
+    badge: "Decarbonisation",
+    desc: "Actionable decarbonisation roadmaps and milestones",
+  },
+  {
     id: "PPN_006",
     label: "PPN 006 Carbon Reduction Plan",
     badge: "Government Tenders",
     desc: "For £5m+ public sector, NHS, and defence procurement",
+  },
+  {
+    id: "SCOPE_3",
+    label: "Scope 3 Emissions Assessment",
+    badge: "Supply Chain",
+    desc: "Upstream and downstream indirect value-chain emissions",
   },
   {
     id: "SECR",
@@ -43,28 +65,22 @@ const serviceItems: { id: ServiceOption; label: string; badge: string; desc: str
     desc: "Mandatory annual reporting for large UK companies & LLPs",
   },
   {
-    id: "CARBON_FOOTPRINT",
-    label: "Business Carbon Footprint",
-    badge: "Scopes 1, 2 & 3",
-    desc: "Full baseline emissions measurement & GHG accounting",
+    id: "EMBODIED_CARBON",
+    label: "Embodied Carbon Reporting",
+    badge: "Built Assets",
+    desc: "Whole-life and upfront embodied carbon for property & construction",
   },
   {
-    id: "CONSULTANCY",
-    label: "Carbon Reduction Consultancy",
-    badge: "Net Zero Roadmaps",
-    desc: "Actionable decarbonisation and Science-Based Targets (SBTi)",
-  },
-  {
-    id: "ONGOING_MANAGEMENT",
-    label: "Ongoing Carbon Management",
-    badge: "Retained Partner",
-    desc: "Continuous data tracking, annual filings, and regulatory updates",
+    id: "LCA",
+    label: "Life Cycle Assessment (LCA)",
+    badge: "ISO 14040/44",
+    desc: "Rigorous product and process environmental impact evaluations",
   },
   {
     id: "OTHER",
-    label: "Other / Bespoke ESG Advisory",
+    label: "Other / Bespoke Carbon Advisory",
     badge: "Advisory",
-    desc: "M&A climate due diligence or custom requirements",
+    desc: "Client questionnaires, custom frameworks or specific requirements",
   },
 ];
 

@@ -9,10 +9,26 @@ function normaliseService(service?: unknown): string {
   const s = service.toUpperCase();
   if (s.includes("PPN")) return "PPN_006";
   if (s.includes("SECR")) return "SECR";
+  if (s.includes("SCOPE_3") || s.includes("SCOPE 3")) return "SCOPE_3";
+  if (s.includes("EMBODIED")) return "EMBODIED_CARBON";
+  if (s.includes("LCA") || s.includes("LIFE CYCLE")) return "LCA";
+  if (s.includes("REDUCTION") || s.includes("PLAN")) return "CARBON_REDUCTION_PLAN";
   if (s.includes("FOOTPRINT")) return "CARBON_FOOTPRINT";
+  if (s.includes("CONSULTATION") || s.includes("CALL") || s.includes("BOOKING")) return "CONSULTATION_CALL";
   if (s.includes("CONSULTANCY")) return "CONSULTANCY";
   if (s.includes("ONGOING") || s.includes("MANAGEMENT")) return "ONGOING_MANAGEMENT";
-  if (s === "PPN_006" || s === "SECR" || s === "CARBON_FOOTPRINT" || s === "CONSULTANCY" || s === "ONGOING_MANAGEMENT") {
+  if (
+    s === "PPN_006" ||
+    s === "SECR" ||
+    s === "CARBON_FOOTPRINT" ||
+    s === "CARBON_REDUCTION_PLAN" ||
+    s === "SCOPE_3" ||
+    s === "EMBODIED_CARBON" ||
+    s === "LCA" ||
+    s === "CONSULTATION_CALL" ||
+    s === "CONSULTANCY" ||
+    s === "ONGOING_MANAGEMENT"
+  ) {
     return s;
   }
   return "OTHER";
@@ -40,6 +56,11 @@ const InquirySchema = z.object({
       "PPN_006",
       "SECR",
       "CARBON_FOOTPRINT",
+      "CARBON_REDUCTION_PLAN",
+      "SCOPE_3",
+      "EMBODIED_CARBON",
+      "LCA",
+      "CONSULTATION_CALL",
       "CONSULTANCY",
       "ONGOING_MANAGEMENT",
       "OTHER",
@@ -110,6 +131,29 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
   }
 
   // 5. Insert into the database
+  // Map new services gracefully to ensure compatibility with legacy check constraints if present
+  const dbServiceValue = (() => {
+    switch (data.service_interested) {
+      case "CARBON_REDUCTION_PLAN":
+        return "CONSULTANCY";
+      case "SCOPE_3":
+        return "CARBON_FOOTPRINT";
+      case "EMBODIED_CARBON":
+      case "LCA":
+      case "CONSULTATION_CALL":
+        return "OTHER";
+      default:
+        return data.service_interested;
+    }
+  })();
+
+  const finalRequirements = [
+    data.service_interested !== dbServiceValue ? `[Selected Service: ${data.service_interested}]` : null,
+    data.specific_requirements,
+  ]
+    .filter(Boolean)
+    .join("\n\n");
+
   try {
     await db.query(
       `INSERT INTO inquiries (
@@ -130,10 +174,10 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
         data.email,
         data.phone || null,
         data.industry || null,
-        data.service_interested,
+        dbServiceValue,
         data.previous_reporting ?? false,
         data.tender_deadline && data.tender_deadline.trim() !== "" ? data.tender_deadline : null,
-        data.specific_requirements || null,
+        finalRequirements || null,
       ]
     );
   } catch (err) {
