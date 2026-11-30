@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "PPN 006 Carbon Reduction Plans | Carbon Pinnacle",
+  title: "PPN 006 Carbon Reduction Plans | Carbon Pinnacle Group",
   description:
     "Win government contracts over £5m with a fully compliant PPN 006 Carbon Reduction Plan. Delivered in 5–10 business days. Covers Scope 1, 2 & 3 emissions, GHG Protocol aligned, with signed Director Declaration.",
 };
@@ -71,7 +71,7 @@ const faqs = [
   {
     question: "What does a compliant Carbon Reduction Plan include?",
     answer:
-      "A compliant PPN 006 Carbon Reduction Plan must include: a commitment to achieving Net Zero by 2050; your organisation's current carbon footprint (Scopes 1, 2, and 3); the emission reduction targets you have set; the measures you are implementing to reduce emissions; and a signed declaration from a director or equivalent. Carbon Pinnacle delivers all of this, formatted and ready for submission.",
+      "A compliant PPN 006 Carbon Reduction Plan must include: a commitment to achieving Net Zero by 2050; your organisation's current carbon footprint (Scopes 1, 2, and 3); the emission reduction targets you have set; the measures you are implementing to reduce emissions; and a signed declaration from a director or equivalent. Carbon Pinnacle Group delivers all of this, formatted and ready for submission.",
   },
 ];
 
@@ -139,7 +139,7 @@ export default function PPN006Page() {
           <div className="mb-14 text-center">
             <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl mb-4">What We Deliver</h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Every Carbon Reduction Plan from Carbon Pinnacle is comprehensive, compliant, and ready to submit with your tender.
+              Every Carbon Reduction Plan from Carbon Pinnacle Group is comprehensive, compliant, and ready to submit with your tender.
             </p>
           </div>
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">

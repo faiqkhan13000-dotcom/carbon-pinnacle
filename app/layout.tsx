@@ -12,8 +12,8 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Carbon Pinnacle | UK Carbon Reporting & Compliance Consultancy",
-    template: "%s | Carbon Pinnacle",
+    default: "Carbon Pinnacle Group | UK Carbon Reporting & Compliance Consultancy",
+    template: "%s | Carbon Pinnacle Group",
   },
   description:
     "Expert UK carbon reporting consultancy specialising in PPN 006 Carbon Reduction Plans, SECR reporting, business carbon footprints and ongoing carbon management.",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Carbon Pinnacle",
+    siteName: "Carbon Pinnacle Group",
   },
   icons: {
     icon: [

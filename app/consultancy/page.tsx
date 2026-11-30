@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Carbon Reduction Consultancy | Carbon Pinnacle",
+  title: "Carbon Reduction Consultancy | Carbon Pinnacle Group",
   description:
     "Strategic carbon reduction consultancy for UK businesses. Science Based Targets, Net Zero roadmaps, supply chain engagement, and board-level reporting. We help you actually reduce emissions — not just report them.",
 };
@@ -145,7 +145,7 @@ export default function ConsultancyPage() {
               Many UK businesses invest in carbon reports to satisfy regulatory or procurement requirements — only to file them and move on. The emissions keep rising, the targets remain aspirational, and the gap between commitment and action widens.
             </p>
             <p className="text-gray-600 leading-relaxed">
-              Carbon Pinnacle bridges that gap. We combine rigorous measurement with hands-on strategic support, ensuring your carbon data drives real decisions — not just compliance tick-boxes.
+              Carbon Pinnacle Group bridges that gap. We combine rigorous measurement with hands-on strategic support, ensuring your carbon data drives real decisions — not just compliance tick-boxes.
             </p>
           </div>
           <div className="rounded-2xl bg-gray-50 ring-1 ring-gray-200 p-8 lg:p-10">
@@ -198,7 +198,7 @@ export default function ConsultancyPage() {
                 34% reduction in Scope 1 &amp; 2 emissions in 18 months
               </h2>
               <p className="text-emerald-100 leading-relaxed mb-5">
-                A 200-person professional services firm engaged Carbon Pinnacle following their first SECR submission. Their baseline revealed that business travel and office energy were responsible for over 80% of their Scope 1 &amp; 2 footprint.
+                A 200-person professional services firm engaged Carbon Pinnacle Group following their first SECR submission. Their baseline revealed that business travel and office energy were responsible for over 80% of their Scope 1 &amp; 2 footprint.
               </p>
               <p className="text-emerald-100 leading-relaxed">
                 We developed a targeted reduction strategy combining a hybrid working policy, office LED retrofit, green energy tariff transition, and rail-first travel guidance. Within 18 months, Scope 1 &amp; 2 emissions fell by 34% against baseline — with a net cost saving of £47,000 per year from energy and travel efficiencies.

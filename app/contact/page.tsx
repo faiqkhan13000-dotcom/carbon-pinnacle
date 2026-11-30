@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Request a Fixed-Price Quote | Carbon Pinnacle",
+  title: "Request a Fixed-Price Quote | Carbon Pinnacle Group",
   description:
     "Get an audit-ready proposal within 24 hours for PPN 006 Carbon Reduction Plans, SECR reporting, or Scope 1-3 business carbon footprints.",
 };
@@ -32,8 +32,8 @@ const trustBadges = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
       </svg>
     ),
-    title: "Procurement Guaranteed",
-    desc: "Signed director declaration ready for government portals.",
+    title: "Procurement-Aligned",
+    desc: "Structured documentation formatted for UK public sector portals.",
   },
 ];
 

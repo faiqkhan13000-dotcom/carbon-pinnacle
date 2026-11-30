@@ -94,7 +94,7 @@ const categories: Category[] = [
     ],
   },
   {
-    title: "Working With Carbon Pinnacle",
+    title: "Working With Carbon Pinnacle Group",
     faqs: [
       {
         question: "How much does it cost?",
@@ -109,7 +109,7 @@ const categories: Category[] = [
       {
         question: "Do you work with SMEs as well as large businesses?",
         answer:
-          "Absolutely. Carbon Pinnacle was specifically built to make carbon reporting accessible to SMEs and growing businesses — not just large corporations with in-house sustainability teams. Whether you have 20 employees or 2,000, we'll tailor our approach and our pricing to suit your needs.",
+          "Absolutely. Carbon Pinnacle Group was specifically built to make carbon reporting accessible to SMEs and growing businesses — not just large corporations with in-house sustainability teams. Whether you have 20 employees or 2,000, we'll tailor our approach and our pricing to suit your needs.",
       },
       {
         question: "Is my data secure?",

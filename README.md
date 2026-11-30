@@ -1,4 +1,4 @@
-# Carbon Pinnacle
+# Carbon Pinnacle Group
 
 > Expert UK carbon reporting and compliance consultancy — Next.js web application.
 
@@ -54,7 +54,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 | `/consultancy` | Carbon Reduction Consultancy |
 | `/ongoing-management` | Ongoing Carbon Management packages |
 | `/how-it-works` | 7-step transparent process page |
-| `/about` | About Carbon Pinnacle |
+| `/about` | About Carbon Pinnacle Group |
 | `/contact` | Quote Request form |
 | `/faqs` | Frequently Asked Questions |
 
@@ -110,4 +110,4 @@ npm start
 
 ## License
 
-© 2024 Carbon Pinnacle Ltd. All rights reserved.
+© 2026 Carbon Pinnacle Group Ltd. All rights reserved.

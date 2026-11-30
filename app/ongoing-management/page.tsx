@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Ongoing Carbon Management | Carbon Pinnacle",
+  title: "Ongoing Carbon Management | Carbon Pinnacle Group",
   description:
     "Dedicated ongoing carbon management for UK businesses. Monthly data collection, quarterly tracking, annual SECR & CRP, regulatory alerts, and a dedicated account manager. Never miss a carbon deadline again.",
 };
@@ -61,7 +61,7 @@ const packageInclusions = [
   {
     title: "Dedicated Account Manager",
     description:
-      "A named Carbon Pinnacle consultant who knows your business inside-out — available by phone and email, with a guaranteed response within one business day.",
+      "A named Carbon Pinnacle Group consultant who knows your business inside-out — available by phone and email, with a guaranteed response within one business day.",
     icon: (
       <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
@@ -350,7 +350,7 @@ export default function OngoingManagementPage() {
           Start your ongoing carbon partnership today
         </h2>
         <p className="text-lg text-gray-600 mb-8 max-w-xl mx-auto">
-          Join growing UK businesses who trust Carbon Pinnacle to manage their carbon obligations year-round. We&apos;ll have you onboarded and reporting within two weeks.
+          Join growing UK businesses who trust Carbon Pinnacle Group to manage their carbon obligations year-round. We&apos;ll have you onboarded and reporting within two weeks.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link

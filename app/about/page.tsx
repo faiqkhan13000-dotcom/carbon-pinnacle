@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "About Us | Carbon Pinnacle",
+  title: "About Us | Carbon Pinnacle Group",
   description:
-    "Carbon Pinnacle — built by environmental specialists committed to making carbon reporting clear, accurate, and accessible for UK businesses.",
+    "Carbon Pinnacle Group — built by environmental specialists committed to making carbon reporting clear, accurate, and accessible for UK businesses.",
   openGraph: {
-    title: "About Carbon Pinnacle",
+    title: "About Carbon Pinnacle Group",
     description:
       "Built by specialists. Guided by purpose. Learn about our team, values, and credentials.",
   },
@@ -44,14 +44,14 @@ const team = [
     initials: "SM",
     name: "Sarah Mitchell",
     title: "Lead Carbon Consultant",
-    bio: "Sarah brings over 10 years of experience in environmental consulting, having worked with businesses across manufacturing, professional services, and the public sector. She holds a BSc in Environmental Science and is a Certified Energy Manager (CEM). Sarah leads all carbon footprint and Carbon Reduction Plan engagements at Carbon Pinnacle.",
+    bio: "Sarah brings over 10 years of experience in environmental consulting, having worked with businesses across manufacturing, professional services, and the public sector. She holds a BSc in Environmental Science and is a Certified Energy Manager (CEM). Sarah leads all carbon footprint and Carbon Reduction Plan engagements at Carbon Pinnacle Group.",
     credentials: ["BSc Environmental Science", "Certified Energy Manager (CEM)", "IEMA Member"],
   },
   {
     initials: "JT",
     name: "James Thornton",
     title: "SECR & Compliance Specialist",
-    bio: "James joined Carbon Pinnacle after several years at a Big 4 professional services firm, where he led sustainability assurance and SECR reporting for listed companies. He specialises in Streamlined Energy and Carbon Reporting (SECR) and government procurement compliance under PPN 006, ensuring clients meet their obligations with confidence.",
+    bio: "James joined Carbon Pinnacle Group after several years at a Big 4 professional services firm, where he led sustainability assurance and SECR reporting for listed companies. He specialises in Streamlined Energy and Carbon Reporting (SECR) and government procurement compliance under PPN 006, ensuring clients meet their obligations with confidence.",
     credentials: ["PPN 006 Specialist", "SECR Reporting Expert", "Former Big 4 Sustainability Lead"],
   },
 ];
@@ -81,7 +81,7 @@ export default function AboutPage() {
             About Us
           </span>
           <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 leading-tight mb-5">
-            About Carbon Pinnacle
+            About Carbon Pinnacle Group
           </h1>
           <p className="text-xl text-emerald-700 font-medium">
             Built by specialists. Guided by purpose.
@@ -95,10 +95,10 @@ export default function AboutPage() {
           <span className="text-emerald-600 text-sm font-semibold tracking-widest uppercase mb-4 block">
             Our Story
           </span>
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">Why We Built Carbon Pinnacle</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">Why We Built Carbon Pinnacle Group</h2>
           <div className="prose prose-lg text-gray-600 leading-relaxed space-y-4">
             <p>
-              Carbon Pinnacle was founded by environmental consultants frustrated with the
+              Carbon Pinnacle Group was founded by environmental consultants frustrated with the
               complexity and cost of carbon reporting for SMEs and growing businesses. Time and
               again, we saw companies facing mandatory reporting obligations — SECR, PPN 006,
               investor due diligence — with no clear, affordable path to compliance.
@@ -106,7 +106,7 @@ export default function AboutPage() {
             <p>
               The options were too often the same: expensive generalist consultants who treated
               carbon as an afterthought, or dense software platforms that demanded sustainability
-              expertise the client simply didn't have. Neither served the businesses that needed
+              expertise the client simply didn&apos;t have. Neither served the businesses that needed
               help most.
             </p>
             <p>
@@ -213,7 +213,7 @@ export default function AboutPage() {
       <section className="py-20 px-6">
         <div className="max-w-3xl mx-auto">
           <span className="text-emerald-600 text-sm font-semibold tracking-widest uppercase mb-4 block">
-            The Carbon Pinnacle Difference
+            The Carbon Pinnacle Group Difference
           </span>
           <h2 className="text-3xl font-bold text-gray-900 mb-10">Why Work With Us</h2>
           <ul className="space-y-5">
