@@ -41,7 +41,7 @@ const FAQS: FAQItem[] = [
   {
     question: "Are reports independently verified?",
     answer:
-      "We prepare structured, evidence-supported carbon reports designed to facilitate internal review, external audit and independent verification. Independent verification (also known as third-party assurance under standards such as ISO 14064-3) is a separate formal assurance engagement conducted by an external accredited auditing body. While Carbon Pinnacle does not act as an independent certification body, our calculation workings, documented assumptions, and DEFRA emission factor trails are compiled specifically to withstand rigorous external audit scrutiny.",
+      "We prepare structured, evidence-supported carbon reports designed to facilitate internal review, external audit and independent verification. Independent verification (also known as third-party assurance under standards such as ISO 14064-3) is a separate formal assurance engagement conducted by an external accredited auditing body. While Carbon Pinnacle Group does not act as an independent certification body, our calculation workings, documented assumptions, and DEFRA emission factor trails are compiled specifically to withstand rigorous external audit scrutiny.",
   },
   {
     question: "How much do your services cost?",

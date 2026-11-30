@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Request a Fixed-Price Quote | Carbon Pinnacle",
+  title: "Request a Fixed-Price Quote | Carbon Pinnacle Group",
   description:
     "Get an audit-ready proposal within 24 hours for PPN 006 Carbon Reduction Plans, SECR reporting, or Scope 1-3 business carbon footprints.",
 };

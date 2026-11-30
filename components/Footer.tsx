@@ -73,11 +73,11 @@ export default function Footer() {
                 </svg>
               </div>
               <span className="text-xl font-extrabold text-white tracking-tight">
-                Carbon Pinnacle
+                Carbon Pinnacle Group
               </span>
             </Link>
             <p className="text-sm leading-relaxed text-slate-400 max-w-sm mb-6">
-              Carbon Pinnacle is a UK carbon consultancy delivering audit-ready carbon reporting, PPN 006 Carbon Reduction Plans, SECR reporting support, Scope 3 assessments, embodied carbon calculations, and Life Cycle Assessments for commercial enterprises.
+              Carbon Pinnacle Group is a UK carbon consultancy delivering audit-ready carbon reporting, PPN 006 Carbon Reduction Plans, SECR reporting support, Scope 3 assessments, embodied carbon calculations, and Life Cycle Assessments for commercial enterprises.
             </p>
 
             <div className="space-y-2 text-xs text-slate-400">
@@ -157,7 +157,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="mt-8 pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <p>
-            &copy; {new Date().getFullYear()} Carbon Pinnacle Ltd. All rights reserved. Registered in England &amp; Wales.
+            &copy; {new Date().getFullYear()} Carbon Pinnacle Group Ltd. All rights reserved. Registered in England &amp; Wales.
           </p>
           <div className="flex items-center gap-6">
             <Link href="/privacy" className="hover:text-slate-300 transition-colors">

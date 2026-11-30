@@ -30,7 +30,7 @@
   <rect x="32" y="32" width="448" height="448" rx="104" fill="url(#cpShine)" />
   <rect x="32" y="32" width="448" height="448" rx="104" stroke="#a7f3d0" stroke-width="4" stroke-opacity="0.3" fill="none" />
 
-  <!-- 3-Tier Carbon Pinnacle Emblem -->
+  <!-- 3-Tier Carbon Pinnacle Group Emblem -->
   <g filter="url(#cpShadow)" stroke="url(#cpStroke)" stroke-linecap="round" stroke-linejoin="round">
     <!-- Top Pinnacle Peak (Diamond) -->
     <polygon

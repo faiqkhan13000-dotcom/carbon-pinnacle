@@ -1,4 +1,4 @@
--- Carbon Pinnacle Database Schema
+-- Carbon Pinnacle Group Database Schema
 -- PostgreSQL schema for inquiry management
 
 CREATE TABLE IF NOT EXISTS inquiries (

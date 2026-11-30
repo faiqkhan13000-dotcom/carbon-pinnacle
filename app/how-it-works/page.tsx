@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "How It Works | Carbon Pinnacle",
+  title: "How It Works | Carbon Pinnacle Group",
   description:
     "Our transparent 7-step carbon reporting process — from initial consultation to final report and ongoing support. No jargon, no surprises.",
   openGraph: {
-    title: "How It Works | Carbon Pinnacle",
+    title: "How It Works | Carbon Pinnacle Group",
     description:
       "Our transparent 7-step carbon reporting process — from initial consultation to final report and ongoing support.",
   },

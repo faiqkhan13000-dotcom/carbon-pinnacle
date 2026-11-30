@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import HomepageView from "@/components/HomepageView";
 
 export const metadata: Metadata = {
-  title: "Audit-Ready Carbon Reporting for UK Commercial Success | Carbon Pinnacle",
+  title: "Audit-Ready Carbon Reporting for UK Commercial Success | Carbon Pinnacle Group",
   description:
     "Win high-value UK government tenders with compliant PPN 006 Carbon Reduction Plans and satisfy SECR reporting obligations — delivered by experienced UK carbon consultants in 5–10 business days.",
   keywords: [
@@ -17,12 +17,12 @@ export const metadata: Metadata = {
     "government tender carbon plan",
   ],
   openGraph: {
-    title: "Audit-Ready Carbon Reporting for UK Commercial Success | Carbon Pinnacle",
+    title: "Audit-Ready Carbon Reporting for UK Commercial Success | Carbon Pinnacle Group",
     description:
       "Win high-value UK government tenders with compliant PPN 006 Carbon Reduction Plans and satisfy SECR reporting obligations — delivered by experienced UK carbon consultants.",
     type: "website",
     locale: "en_GB",
-    siteName: "Carbon Pinnacle",
+    siteName: "Carbon Pinnacle Group",
   },
 };
 
@@ -30,7 +30,7 @@ export default function HomePage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    name: "Carbon Pinnacle",
+    name: "Carbon Pinnacle Group",
     description:
       "Specialist UK carbon reporting consultancy delivering PPN 006 Carbon Reduction Plans, SECR reporting support, Scope 1–3 carbon footprints, embodied carbon reporting, and Life Cycle Assessments.",
     address: {

@@ -273,7 +273,7 @@ export default function HomepageView() {
                 Carbon Reports, Reduction Plans &amp; Compliance: Done For You
               </h2>
               <p className="mt-4 text-base text-slate-600 leading-relaxed">
-                You do not need to become a carbon reporting specialist to satisfy procurement and regulatory requirements. Carbon Pinnacle provides complete, consultant-led carbon accounting support from initial data intake to final executive presentation.
+                You do not need to become a carbon reporting specialist to satisfy procurement and regulatory requirements. Carbon Pinnacle Group provides complete, consultant-led carbon accounting support from initial data intake to final executive presentation.
               </p>
               <div className="mt-8">
                 <a
@@ -291,7 +291,7 @@ export default function HomepageView() {
             <div className="lg:col-span-7">
               <div className="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200/90 shadow-md">
                 <h3 className="text-lg font-bold text-slate-900 mb-6">
-                  How Carbon Pinnacle handles your complete reporting journey:
+                  How Carbon Pinnacle Group handles your complete reporting journey:
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {[
@@ -401,7 +401,7 @@ export default function HomepageView() {
                     </div>
 
                     <div className="text-xs">
-                      <span className="font-bold text-emerald-800 block mb-0.5">How Carbon Pinnacle Helps:</span>
+                      <span className="font-bold text-emerald-800 block mb-0.5">How Carbon Pinnacle Group Helps:</span>
                       <span className="text-slate-700">{service.howWeHelp}</span>
                     </div>
                   </div>
@@ -441,7 +441,7 @@ export default function HomepageView() {
         </div>
       </section>
 
-      {/* ── SECTION 7: WHY CARBON PINNACLE? ───────────────────────────────── */}
+      {/* ── SECTION 7: WHY CARBON PINNACLE GROUP? ─────────────────────────── */}
       <section className="py-24 bg-[#f4f8f5] border-b border-slate-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center mb-16">

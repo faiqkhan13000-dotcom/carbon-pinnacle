@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Business Carbon Footprint | Carbon Pinnacle",
+  title: "Business Carbon Footprint | Carbon Pinnacle Group",
   description:
     "Comprehensive Scope 1, 2 & 3 carbon footprint measurement for UK businesses. GHG Protocol aligned, DEFRA emission factors, ISO 14064 compliant. Includes full report, data dashboard, and reduction recommendations.",
 };

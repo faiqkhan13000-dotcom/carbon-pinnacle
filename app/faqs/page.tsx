@@ -3,11 +3,11 @@ import Link from "next/link";
 import { FAQAccordion } from "./FAQAccordion";
 
 export const metadata: Metadata = {
-  title: "FAQs | Carbon Pinnacle",
+  title: "FAQs | Carbon Pinnacle Group",
   description:
-    "Answers to your questions about PPN 006 Carbon Reduction Plans, SECR reporting, business carbon footprints, and working with Carbon Pinnacle.",
+    "Answers to your questions about PPN 006 Carbon Reduction Plans, SECR reporting, business carbon footprints, and working with Carbon Pinnacle Group.",
   openGraph: {
-    title: "Frequently Asked Questions | Carbon Pinnacle",
+    title: "Frequently Asked Questions | Carbon Pinnacle Group",
     description:
       "Answers to your questions about PPN 006 Carbon Reduction Plans, SECR reporting, and business carbon footprints.",
   },

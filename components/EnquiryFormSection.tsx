@@ -458,7 +458,7 @@ export default function EnquiryFormSection({
                         className="mt-0.5 h-4 w-4 rounded border-slate-300 text-emerald-700 focus:ring-emerald-600"
                       />
                       <span className="text-xs text-slate-600 leading-snug">
-                        I acknowledge that Carbon Pinnacle will process my details to respond to this commercial enquiry in accordance with the{" "}
+                        I acknowledge that Carbon Pinnacle Group will process my details to respond to this commercial enquiry in accordance with the{" "}
                         <a href="/privacy" target="_blank" className="text-emerald-700 underline font-medium">
                           Privacy Policy
                         </a>

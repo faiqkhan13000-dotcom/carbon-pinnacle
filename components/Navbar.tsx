@@ -98,7 +98,7 @@ export default function Navbar() {
               </div>
               <div className="flex flex-col">
                 <span className="text-xl font-extrabold tracking-tight text-slate-900 group-hover:text-emerald-700 transition-colors">
-                  Carbon Pinnacle
+                  Carbon Pinnacle Group
                 </span>
                 <span className="text-[10px] uppercase font-bold tracking-widest text-emerald-700 -mt-1">
                   UK Carbon Consultancy

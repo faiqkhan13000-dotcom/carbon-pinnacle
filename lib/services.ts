@@ -8,7 +8,7 @@ export interface ServiceItem {
   iconName: string;
   situation: string; // for "What brings you here?"
   problem: string; // Customer problem
-  howWeHelp: string; // How Carbon Pinnacle helps
+  howWeHelp: string; // How Carbon Pinnacle Group helps
   description: string; // Short description
   turnaround: string;
   ctaText: string;

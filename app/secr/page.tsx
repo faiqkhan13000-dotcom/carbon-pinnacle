@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "SECR Reporting Support | Carbon Pinnacle",
+  title: "SECR Reporting Support | Carbon Pinnacle Group",
   description:
     "Expert Streamlined Energy and Carbon Reporting (SECR) support for large UK businesses. We handle your annual Directors' report submission — fully compliant, accurately calculated, on time.",
 };
@@ -42,7 +42,7 @@ const benefits = [
   },
   {
     title: "Save Internal Resource",
-    description: "Carbon reporting is time-intensive. Outsourcing to Carbon Pinnacle frees your finance and operations teams to focus on core business activities.",
+    description: "Carbon reporting is time-intensive. Outsourcing to Carbon Pinnacle Group frees your finance and operations teams to focus on core business activities.",
     icon: (
       <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
@@ -120,7 +120,7 @@ export default function SECRPage() {
               SECR (Streamlined Energy and Carbon Reporting) has applied since April 2019 and affects a wide range of UK organisations. If your business meets any of the thresholds below, you have a legal obligation to report.
             </p>
             <p className="text-gray-600 leading-relaxed">
-              Failure to comply can result in Companies House filings being rejected and reputational consequences. Carbon Pinnacle ensures your disclosures are accurate, complete, and submitted on time every year.
+              Failure to comply can result in Companies House filings being rejected and reputational consequences. Carbon Pinnacle Group ensures your disclosures are accurate, complete, and submitted on time every year.
             </p>
           </div>
           <div className="rounded-2xl bg-gray-50 ring-1 ring-gray-200 p-8">
@@ -194,7 +194,7 @@ export default function SECRPage() {
         <div className="mb-14 text-center">
           <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl mb-4">Benefits of Expert SECR Support</h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Working with Carbon Pinnacle goes beyond compliance — it builds the carbon intelligence your business needs to thrive.
+            Working with Carbon Pinnacle Group goes beyond compliance — it builds the carbon intelligence your business needs to thrive.
           </p>
         </div>
         <div className="grid gap-8 sm:grid-cols-2">
@@ -244,7 +244,7 @@ export default function SECRPage() {
       <section className="mx-auto max-w-4xl px-6 py-20 text-center">
         <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl mb-4">Ready to simplify your SECR reporting?</h2>
         <p className="text-lg text-gray-600 mb-8 max-w-xl mx-auto">
-          Contact Carbon Pinnacle today to discuss your SECR requirements. We&apos;ll scope your project and provide a fixed-fee proposal within 48 hours.
+          Contact Carbon Pinnacle Group today to discuss your SECR requirements. We&apos;ll scope your project and provide a fixed-fee proposal within 48 hours.
         </p>
         <Link
           href="/contact"

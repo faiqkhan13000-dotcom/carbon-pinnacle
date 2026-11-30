@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Carbon Pinnacle",
+  title: "Privacy Policy | Carbon Pinnacle Group",
   description:
-    "Carbon Pinnacle privacy policy explaining how we collect, store, and process business and contact information in compliance with UK GDPR and data protection laws.",
+    "Carbon Pinnacle Group privacy policy explaining how we collect, store, and process business and contact information in compliance with UK GDPR and data protection laws.",
 };
 
 export default function PrivacyPage() {
@@ -22,7 +22,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="text-sm text-slate-500 mt-2">
-            Last updated: November 2026 | Carbon Pinnacle Ltd
+            Last updated: November 2026 | Carbon Pinnacle Group Ltd
           </p>
         </div>
 
@@ -30,7 +30,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-bold text-slate-900 mb-3">1. Overview &amp; Data Controller</h2>
             <p>
-              Carbon Pinnacle Ltd (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) is committed to protecting the privacy and security of your business and personal data. This privacy notice explains how we collect, handle, and store information provided through our website, enquiry forms, and commercial client engagements in full compliance with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.
+              Carbon Pinnacle Group Ltd (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) is committed to protecting the privacy and security of your business and personal data. This privacy notice explains how we collect, handle, and store information provided through our website, enquiry forms, and commercial client engagements in full compliance with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.
             </p>
           </section>
 
@@ -59,7 +59,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-bold text-slate-900 mb-3">4. Client Confidentiality &amp; Data Security</h2>
             <p>
-              All energy, utility, fleet, and operational activity data shared with Carbon Pinnacle for carbon calculation purposes is treated as strictly confidential. We maintain enterprise-grade technical and organisational security measures. We do not sell, rent, or trade your data to third parties.
+              All energy, utility, fleet, and operational activity data shared with Carbon Pinnacle Group for carbon calculation purposes is treated as strictly confidential. We maintain enterprise-grade technical and organisational security measures. We do not sell, rent, or trade your data to third parties.
             </p>
           </section>
 
@@ -76,7 +76,7 @@ export default function PrivacyPage() {
               If you have any questions regarding this Privacy Policy or our data handling practices, please write to:
             </p>
             <p className="mt-2 text-slate-800 font-medium">
-              Carbon Pinnacle Ltd<br />
+              Carbon Pinnacle Group Ltd<br />
               12 St James&apos;s Square, Mayfair, London, SW1Y 4RB<br />
               Email: <a href="mailto:info@carbonpinnacle.co.uk" className="text-emerald-700 underline">info@carbonpinnacle.co.uk</a>
             </p>
