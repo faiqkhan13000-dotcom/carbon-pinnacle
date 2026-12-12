@@ -129,3 +129,116 @@ export const SERVICES: ServiceItem[] = [
     href: "/contact?service=LCA",
   },
 ];
+
+export interface OutcomeService {
+  id: string;
+  number: string;
+  question: string;
+  description: string;
+  serviceName: string;
+  serviceId: string;
+  href: string;
+  turnaround: string;
+  overview: string;
+  frameworks: string[];
+  whatsIncluded: string[];
+}
+
+export const OUTCOME_SERVICES: OutcomeService[] = [
+  {
+    id: "TENDER_NHS_CRP",
+    number: "01",
+    question: "Need a Carbon Reduction Plan for a Tender or NHS Contract?",
+    description:
+      "Bidding for a government contract, NHS contract, NHS Carbon Framework or NHS Evergreen Supply Chain tender? We can help you meet procurement and carbon reporting requirements with a professionally prepared Carbon Reduction Plan, aligned with PPN 006 and relevant NHS sustainability requirements.",
+    serviceName: "Carbon Reduction Plans & Tender Compliance",
+    serviceId: "PPN_006",
+    href: "/ppn-006",
+    turnaround: "5–10 business days (expedited available)",
+    overview:
+      "Professionally prepared, compliant Carbon Reduction Plans built for UK central government tenders, NHS contracts, the NHS Carbon Framework, and NHS Evergreen Supply Chain submissions.",
+    frameworks: [
+      "PPN 006 / PPN 006-aligned reporting",
+      "NHS Carbon Framework & NHS Evergreen Supply Chain",
+      "GHG Protocol & DEFRA/DESNZ conversion factors",
+    ],
+    whatsIncluded: [
+      "Baseline Scope 1, Scope 2, and required Scope 3 emissions calculations",
+      "Net Zero commitment statement and clear emissions reduction targets",
+      "Completed and planned carbon reduction measures tailored to your business",
+      "Publication-ready Carbon Reduction Plan formatted for director sign-off and tender portals",
+    ],
+  },
+  {
+    id: "CARBON_ENERGY_REPORTING",
+    number: "02",
+    question: "I Need Help with Carbon & Energy Reporting",
+    description:
+      "Been asked to report your emissions or meet SECR requirements? We'll take care of the calculations and reporting, helping you understand your obligations and report with confidence.",
+    serviceName: "Carbon & Energy Reporting",
+    serviceId: "SECR",
+    href: "/secr",
+    turnaround: "5–10 business days",
+    overview:
+      "End-to-end energy and emissions reporting support for UK businesses meeting statutory SECR disclosures or formal stakeholder reporting obligations.",
+    frameworks: [
+      "Streamlined Energy and Carbon Reporting (SECR)",
+      "Companies Act 2006 Directors' Report disclosures",
+      "DEFRA/DESNZ conversion factors & GHG Protocol",
+    ],
+    whatsIncluded: [
+      "Collection and verification of gas, electricity, and transport energy data",
+      "Scope 1 and Scope 2 greenhouse gas calculations in tonnes of CO₂e",
+      "Intensity ratio selection and calculation plus year-on-year comparisons",
+      "Energy efficiency narrative and audit-ready disclosure tables for your Directors' Report",
+    ],
+  },
+  {
+    id: "SUPPLY_CHAIN_NHS",
+    number: "03",
+    question: "I Need to Meet Customer, Supply Chain or NHS Requirements",
+    description:
+      "Have customers asking for your Scope 1, 2 and 3 emissions data? Supplying the NHS and need help meeting its carbon reporting requirements? We'll help you understand what's needed, measure your emissions and prepare the reports your customers and supply chain require.",
+    serviceName: "Supply Chain Sustainability & Carbon Management",
+    serviceId: "SCOPE_3",
+    href: "/carbon-footprint",
+    turnaround: "7–14 business days",
+    overview:
+      "Practical emissions measurement and reporting support to satisfy corporate supply chain questionnaires, Scope 3 data requests, and NHS supplier sustainability requirements.",
+    frameworks: [
+      "GHG Protocol Corporate & Scope 3 Standards",
+      "NHS Supplier Sustainability & Evergreen expectations",
+      "DEFRA/DESNZ conversion factors",
+    ],
+    whatsIncluded: [
+      "Clarification of exact customer, supply chain, or NHS reporting expectations",
+      "Scope 1, 2, and relevant Scope 3 calculations (purchased goods, travel, freight, waste)",
+      "Transparent calculation workings and documented assumptions for buyer review",
+      "Customer-ready emissions reports and ongoing carbon management guidance",
+    ],
+  },
+  {
+    id: "FOOTPRINT_NET_ZERO",
+    number: "04",
+    question: "I Want to Measure My Carbon Footprint & Work Towards Net Zero or Carbon Neutrality",
+    description:
+      "Want to understand your organisation's environmental impact, reduce emissions and work towards your sustainability goals? We'll help you measure your carbon footprint and develop a practical strategy to reduce emissions and progress towards Net Zero or Carbon Neutrality.",
+    serviceName: "Carbon Footprinting & Net Zero Strategy",
+    serviceId: "CARBON_FOOTPRINT",
+    href: "/consultancy",
+    turnaround: "5–12 business days",
+    overview:
+      "Comprehensive organisational carbon footprint measurement paired with a practical, commercially realistic decarbonisation roadmap towards Net Zero or Carbon Neutrality.",
+    frameworks: [
+      "GHG Protocol Corporate Standard",
+      "DEFRA/DESNZ conversion factors",
+      "Practical Net Zero & Carbon Neutrality pathways",
+    ],
+    whatsIncluded: [
+      "Full organisational carbon footprint across Scope 1, Scope 2, and key Scope 3 sources",
+      "Hotspot analysis identifying your largest emissions drivers across operations",
+      "Prioritised, practical emissions reduction strategy and implementation milestones",
+      "Structured baseline report to track year-on-year progress towards Net Zero or Carbon Neutrality",
+    ],
+  },
+];
