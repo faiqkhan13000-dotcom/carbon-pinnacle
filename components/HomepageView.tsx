@@ -1,14 +1,16 @@
 "use client";
 
 import { useState } from "react";
-import { SERVICES } from "@/lib/services";
+import { OUTCOME_SERVICES, type OutcomeService } from "@/lib/services";
 import EnquiryFormSection from "./EnquiryFormSection";
 import HomepageFAQ from "./HomepageFAQ";
 import BookingModal from "./BookingModal";
+import ServiceOutcomeModal from "./ServiceOutcomeModal";
 
 export default function HomepageView() {
   const [selectedServiceId, setSelectedServiceId] = useState<string>("CARBON_FOOTPRINT");
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
+  const [activeOutcome, setActiveOutcome] = useState<OutcomeService | null>(null);
 
   const handleSelectServiceAndScroll = (serviceId: string) => {
     setSelectedServiceId(serviceId);
@@ -48,10 +50,16 @@ export default function HomepageView() {
           {/* Exact Supporting Copy */}
           <div className="mt-6 max-w-3xl mx-auto space-y-4 text-base sm:text-lg text-slate-600 leading-relaxed">
             <p>
-              Win high-value government tenders with professionally prepared PPN 006 Carbon Reduction Plans and get support with your SECR reporting obligations — delivered by experienced UK carbon consultants.
+              Preparing for a government tender? Been asked to provide Scope 3 emissions data? Need help with SECR, supply chain or NHS carbon reporting?
+            </p>
+            <p>
+              Knowing what&apos;s required and getting the calculations right can be challenging.
+            </p>
+            <p className="font-semibold text-slate-800">
+              We make it easier.
             </p>
             <p className="text-slate-500 text-sm sm:text-base">
-              From carbon footprint calculations and Scope 3 assessments to reduction plans, embodied carbon reports and Life Cycle Assessments, we make complex carbon reporting clearer and easier to manage.
+              From supply chain and NHS carbon reporting to PPN 006 Carbon Reduction Plans, SECR compliance and Scope 1, 2 and 3 emissions reporting, our experienced UK carbon consultants handle the technical details and reporting complexities. We provide the carbon data your customers need and help you develop effective Net Zero Strategies, so you can stay focused on running your business.
             </p>
           </div>
 
@@ -114,329 +122,69 @@ export default function HomepageView() {
       </section>
 
       {/* ── SECTION 3: WHAT BRINGS YOU HERE? ───────────────────────────────── */}
-      <section className="py-24 bg-[#f4f8f5] border-b border-slate-200/80 scroll-mt-16">
+      <section id="services" className="py-24 bg-gradient-to-br from-emerald-800 via-emerald-900 to-forest-950 border-b border-emerald-950/40 scroll-mt-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <span className="text-xs font-bold uppercase tracking-widest text-emerald-800 bg-emerald-100/70 px-3.5 py-1 rounded-full border border-emerald-200">
+            <span className="text-xs font-bold uppercase tracking-widest text-emerald-200 bg-emerald-500/20 px-3.5 py-1 rounded-full border border-emerald-400/30">
               Find Your Solution
             </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-4">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mt-4">
               What brings you here?
             </h2>
-            <p className="text-base text-slate-600 mt-3 leading-relaxed">
-              Choose the situation that best describes your requirements. We&apos;ll help you identify the right carbon reporting support.
+            <p className="text-base text-emerald-100/90 mt-3 leading-relaxed">
+              Pick the outcome you need below, or{" "}
+              <button
+                type="button"
+                onClick={() => setIsBookingModalOpen(true)}
+                className="font-semibold text-white hover:text-emerald-200 underline decoration-emerald-300 underline-offset-4"
+              >
+                book a call
+              </button>
+              .
             </p>
           </div>
 
-          {/* Seven Selectable Options */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {SERVICES.map((service) => {
-              const isSelected = selectedServiceId === service.id;
-              return (
-                <div
-                  key={service.id}
-                  onClick={() => handleSelectServiceAndScroll(service.id)}
-                  role="button"
-                  tabIndex={0}
-                  onKeyDown={(e) => {
-                    if (e.key === "Enter" || e.key === " ") {
-                      handleSelectServiceAndScroll(service.id);
-                    }
-                  }}
-                  className={`group relative flex flex-col justify-between p-6 rounded-2xl cursor-pointer transition-all duration-200 border text-left ${
-                    isSelected
-                      ? "bg-white border-emerald-600 ring-2 ring-emerald-600/30 shadow-md translate-y-[-2px]"
-                      : "bg-white hover:bg-slate-50/80 border-slate-200/90 shadow-xs hover:border-emerald-300 hover:shadow-sm"
-                  }`}
-                >
-                  <div>
-                    <div className="flex items-center justify-between mb-3">
-                      <span className="text-xs font-black text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-md">
-                        {service.number}
-                      </span>
-                      <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
-                        {service.badge}
-                      </span>
-                    </div>
-
-                    <h3 className="text-lg font-bold text-slate-900 group-hover:text-emerald-800 transition-colors">
-                      {service.title}
-                    </h3>
-
-                    <p className="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      {service.situation}
-                    </p>
-                  </div>
-
-                  <div className="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-semibold text-emerald-700 group-hover:text-emerald-800 flex items-center gap-1.5">
-                      <span>{isSelected ? "Selected ✓" : "Select this requirement"}</span>
-                      <span className="transition-transform group-hover:translate-x-1">&rarr;</span>
-                    </span>
-                    <span className="text-[11px] text-slate-500">
-                      {service.turnaround.split("(")[0].trim()}
-                    </span>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-
-          <p className="mt-8 text-center text-xs text-slate-500">
-            Clicking an option saves your requirement and carries it directly into our tailored quote form below.
-          </p>
-        </div>
-      </section>
-
-      {/* ── SECTION 4: CUSTOMER PROBLEM SECTION ───────────────────────────── */}
-      <section className="py-24 bg-white border-b border-slate-200">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-emerald-800 bg-emerald-50 px-3.5 py-1 rounded-full border border-emerald-200">
-              The Reality of Compliance
-            </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-4 leading-tight">
-              Carbon reporting requirements can create real pressure on your business.
-            </h2>
-            <p className="text-base text-slate-600 mt-4 leading-relaxed">
-              Whether you are preparing a major public tender submission or satisfying mandatory statutory disclosures, delay and incomplete documentation carry genuine commercial risk.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* Problem 1 */}
-            <div className="p-8 rounded-2xl bg-[#f4f8f5] border border-slate-200/90 shadow-xs flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-lg mb-6">
-                  01
-                </div>
-                <h3 className="text-xl font-bold text-slate-900">
-                  Deadlines approaching
-                </h3>
-                <p className="mt-3 text-sm text-slate-600 leading-relaxed">
-                  Tender submission dates and annual Companies House financial year-end deadlines arrive quickly. Scrambling to assemble fuel bills, utility statements, and supply-chain records in the final days causes unnecessary stress and risks missing submission cut-offs.
-                </p>
-              </div>
-              <div className="mt-6 pt-4 border-t border-emerald-200/60 text-xs text-slate-500">
-                <strong>Commercial impact:</strong> Disqualification from procurement frameworks or missed statutory compliance windows.
-              </div>
-            </div>
-
-            {/* Problem 2 */}
-            <div className="p-8 rounded-2xl bg-[#f4f8f5] border border-slate-200/90 shadow-xs flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-lg mb-6">
-                  02
-                </div>
-                <h3 className="text-xl font-bold text-slate-900">
-                  Unclear reporting requirements
-                </h3>
-                <p className="mt-3 text-sm text-slate-600 leading-relaxed">
-                  Navigating the differences between PPN 006 requirements, SECR thresholds, and Scope 3 categories is challenging for non-specialists. Many businesses are unsure which emissions scopes apply, which conversion factors to use, or what constitutes an audit-ready declaration.
-                </p>
-              </div>
-              <div className="mt-6 pt-4 border-t border-emerald-200/60 text-xs text-slate-500">
-                <strong>Commercial impact:</strong> Misaligned reporting boundaries, wasted internal hours, and reports that fail procurement checks.
-              </div>
-            </div>
-
-            {/* Problem 3 */}
-            <div className="p-8 rounded-2xl bg-[#f4f8f5] border border-slate-200/90 shadow-xs flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-lg mb-6">
-                  03
-                </div>
-                <h3 className="text-xl font-bold text-slate-900">
-                  Lack of supporting evidence &amp; confidence
-                </h3>
-                <p className="mt-3 text-sm text-slate-600 leading-relaxed">
-                  Black-box software generators often produce numbers without transparent audit trails or referenced calculation workings. When procurement evaluators or statutory auditors ask for the underlying activity data and methodology, teams struggle to provide defensible evidence.
-                </p>
-              </div>
-              <div className="mt-6 pt-4 border-t border-emerald-200/60 text-xs text-slate-500">
-                <strong>Commercial impact:</strong> Failed procurement scoring, reputational exposure, and director liability on signed declarations.
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── SECTION 5: OUR SOLUTION ───────────────────────────────────────── */}
-      <section className="py-24 bg-[#f4f8f5] border-b border-slate-200">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <div className="lg:col-span-5">
-              <span className="text-xs font-bold uppercase tracking-widest text-emerald-800 bg-emerald-100/70 px-3.5 py-1 rounded-full border border-emerald-200">
-                Consultant-Led Delivery
-              </span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-4 leading-tight">
-                Carbon Reports, Reduction Plans &amp; Compliance: Done For You
-              </h2>
-              <p className="mt-4 text-base text-slate-600 leading-relaxed">
-                You do not need to become a carbon reporting specialist to satisfy procurement and regulatory requirements. Carbon Pinnacle Group provides complete, consultant-led carbon accounting support from initial data intake to final executive presentation.
-              </p>
-              <div className="mt-8">
-                <a
-                  href="#contact"
-                  className="inline-flex items-center gap-2 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm px-7 py-3.5 shadow-sm transition-all"
-                >
-                  <span>Discuss Your Project Scope</span>
-                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                  </svg>
-                </a>
-              </div>
-            </div>
-
-            <div className="lg:col-span-7">
-              <div className="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200/90 shadow-md">
-                <h3 className="text-lg font-bold text-slate-900 mb-6">
-                  How Carbon Pinnacle Group handles your complete reporting journey:
-                </h3>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {[
-                    {
-                      step: "01",
-                      title: "Understand reporting requirements",
-                      desc: "We clarify the exact compliance standards, procurement criteria, or statutory thresholds applicable to your organisation.",
-                    },
-                    {
-                      step: "02",
-                      title: "Establish correct reporting scope",
-                      desc: "We define precise organisational and operational boundaries across Scope 1, 2, and applicable Scope 3 categories.",
-                    },
-                    {
-                      step: "03",
-                      title: "Organise relevant business information",
-                      desc: "We supply clear intake templates and assist your team in collating fuel, energy, travel, and material records without disruption.",
-                    },
-                    {
-                      step: "04",
-                      title: "Calculate applicable emissions",
-                      desc: "We compute your footprint using official UK government (DEFRA/DESNZ) emission conversion factors and recognised protocols.",
-                    },
-                    {
-                      step: "05",
-                      title: "Prepare structured carbon reports",
-                      desc: "We author complete, professionally formatted documentation ready for director sign-off, Companies House, or tender portals.",
-                    },
-                    {
-                      step: "06",
-                      title: "Identify reduction opportunities",
-                      desc: "We highlight practical, commercially sensible operational decarbonisation opportunities to lower your long-term footprint.",
-                    },
-                    {
-                      step: "07",
-                      title: "Understand your reporting results",
-                      desc: "We walk your leadership team through the calculations so you understand every figure and can discuss findings confidently.",
-                    },
-                    {
-                      step: "★",
-                      title: "Zero software burden",
-                      desc: "No expensive recurring SaaS licences to learn or manage. You receive dedicated senior consultant expertise on a fixed-fee basis.",
-                    },
-                  ].map((item, idx) => (
-                    <div key={idx} className="p-4 rounded-xl bg-[#f4f8f5] border border-slate-100 flex items-start gap-3">
-                      <span className="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
-                        {item.step}
-                      </span>
-                      <div>
-                        <h4 className="text-sm font-bold text-slate-900 leading-snug">{item.title}</h4>
-                        <p className="text-xs text-slate-600 mt-1 leading-relaxed">{item.desc}</p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── SECTION 6: OUR SERVICES ───────────────────────────────────────── */}
-      <section id="services" className="py-24 bg-white border-b border-slate-200 scroll-mt-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-emerald-800 bg-emerald-50 px-3.5 py-1 rounded-full border border-emerald-200">
-              Consultancy Capabilities
-            </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-4">
-              Our Services
-            </h2>
-            <p className="text-base text-slate-600 mt-3 leading-relaxed">
-              Seven distinct carbon accounting and consultancy services designed to satisfy statutory compliance, commercial procurement, and project-specific requirements.
-            </p>
-          </div>
-
-          {/* Seven Individual Service Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {SERVICES.map((service) => (
+          {/* Four Outcome Boxes */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {OUTCOME_SERVICES.map((outcome) => (
               <div
-                key={service.id}
-                className="group relative flex flex-col justify-between bg-[#f4f8f5] rounded-3xl p-8 border border-slate-200/90 shadow-sm card-hover hover:border-emerald-500/50 hover:bg-white"
+                key={outcome.id}
+                className="group relative flex flex-col justify-between p-7 rounded-2xl bg-white border border-emerald-200/30 shadow-lg hover:border-emerald-300 hover:shadow-xl transition-all duration-200 text-left"
               >
                 <div>
-                  <div className="flex items-center justify-between mb-4">
-                    <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-emerald-100/80 text-emerald-900 border border-emerald-200">
-                      {service.tag}
+                  <div className="flex items-center justify-between gap-2 mb-4">
+                    <span className="text-xs font-black text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-md">
+                      {outcome.number}
                     </span>
-                    <span className="text-xs font-semibold text-slate-500">
-                      {service.number}
+                    <span className="text-[11px] font-semibold px-3 py-1 rounded-full bg-emerald-50/80 text-emerald-800 border border-emerald-200/70">
+                      {outcome.serviceName}
                     </span>
                   </div>
 
-                  <h3 className="text-xl font-bold text-slate-900 group-hover:text-emerald-800 transition-colors">
-                    {service.title}
+                  <h3 className="text-xl font-bold text-slate-900 group-hover:text-emerald-800 transition-colors leading-snug">
+                    {outcome.question}
                   </h3>
 
-                  <p className="mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    {service.description}
+                  <p className="mt-3 text-sm text-slate-600 leading-relaxed">
+                    {outcome.description}
                   </p>
-
-                  {/* Customer Problem & How We Help Block */}
-                  <div className="mt-6 space-y-3 pt-4 border-t border-slate-200">
-                    <div className="text-xs">
-                      <span className="font-bold text-slate-900 block mb-0.5">Customer Problem:</span>
-                      <span className="text-slate-600">{service.problem}</span>
-                    </div>
-
-                    <div className="text-xs">
-                      <span className="font-bold text-emerald-800 block mb-0.5">How Carbon Pinnacle Group Helps:</span>
-                      <span className="text-slate-700">{service.howWeHelp}</span>
-                    </div>
-                  </div>
                 </div>
 
-                <div className="mt-8 pt-4 border-t border-slate-200 flex items-center justify-between">
-                  <span className="text-[11px] font-medium text-slate-500">
-                    Turnaround: {service.turnaround.split("(")[0].trim()}
+                <div className="mt-6 pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <span className="text-xs font-semibold text-slate-700">
+                    {outcome.serviceName}
                   </span>
                   <button
                     type="button"
-                    onClick={() => handleSelectServiceAndScroll(service.id)}
-                    className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-800 hover:text-emerald-900 group-hover:underline"
+                    onClick={() => setActiveOutcome(outcome)}
+                    className="inline-flex items-center justify-center gap-1.5 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold px-5 py-2.5 shadow-xs transition-all shrink-0"
                   >
-                    <span>{service.ctaText}</span>
+                    <span>Click here</span>
                     <span>&rarr;</span>
                   </button>
                 </div>
               </div>
             ))}
-          </div>
-
-          {/* Quick guidance note */}
-          <div className="mt-12 text-center">
-            <p className="text-xs text-slate-500">
-              Unsure which service matches your exact requirement?{" "}
-              <button
-                type="button"
-                onClick={() => setIsBookingModalOpen(true)}
-                className="text-emerald-800 font-bold hover:underline"
-              >
-                Book a 30-minute scoping call
-              </button>{" "}
-              or select any service to carry it into our enquiry form.
-            </p>
           </div>
         </div>
       </section>
@@ -501,7 +249,7 @@ export default function HomepageView() {
         </div>
       </section>
 
-      {/* ── SECTION 8: HOW IT WORKS ───────────────────────────────────────── */}
+      {/* ── SECTION 8: HOW OUR PROCESS WORKS ──────────────────────────────── */}
       <section id="how-it-works" className="py-24 bg-white border-b border-slate-200 scroll-mt-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-16">
@@ -509,10 +257,10 @@ export default function HomepageView() {
               Clear 5-Step Process
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-4">
-              How It Works
+              How Our Process Works
             </h2>
-            <p className="text-base text-slate-600 mt-3">
-              A transparent, structured process designed to minimise demands on your internal operations.
+            <p className="text-base text-slate-600 mt-3 leading-relaxed">
+              From your first conversation with us to your finished report, we&apos;ll help you every step of the way.
             </p>
           </div>
 
@@ -521,28 +269,28 @@ export default function HomepageView() {
             {[
               {
                 step: "01",
-                title: "Tell us what you need",
-                desc: "Complete our quick quote form or join a 30-minute scoping call to share your reporting goals, tender specifications, and timeline.",
+                title: "Tell Us What You Need",
+                desc: "Not sure where to start? That's fine. Tell us a little about your business, what you need and what you're trying to achieve. We'll listen, answer your questions and help you find the right solution.",
               },
               {
                 step: "02",
-                title: "We define the scope",
-                desc: "We confirm your statutory or tender reporting boundaries, recommend the right service, and issue a clear, fixed-price proposal.",
+                title: "We Make a Plan",
+                desc: "We'll look at what you need, work out what's involved and explain how we'll get it done. You'll know what information we need from you, how much it will cost and when your report will be ready – before we start.",
               },
               {
                 step: "03",
-                title: "We review your data",
-                desc: "We supply our structured data template, guide your record collation, and review your utility, fleet, and spend records for completeness.",
+                title: "We Help You Gather the Data",
+                desc: "You don't need to be a carbon expert. We'll show you exactly what information we need, provide simple templates and help you fill in any gaps.",
               },
               {
                 step: "04",
-                title: "We prepare your report",
-                desc: "Our carbon specialists calculate emissions using DEFRA conversion factors, apply GHG Protocol methodologies, and author your report.",
+                title: "We Take Care of the Technical Work",
+                desc: "Our experts handle the carbon calculations, check the figures and prepare your report using industry-standard methodologies and certified tools. Just leave the technical details to us.",
               },
               {
                 step: "05",
-                title: "We deliver the work",
-                desc: "Receive your audit-ready Carbon Reduction Plan or compliance report, signed off and formatted for immediate submission.",
+                title: "Receive Your Completed Report",
+                desc: "You'll receive a clear, executive-level report explaining your carbon footprint in detail, prepared and ready for its intended purpose – whether that's a tender submission, SECR reporting or gaining a better understanding of your organisation's emissions.",
               },
             ].map((step, idx) => (
               <div
@@ -570,16 +318,23 @@ export default function HomepageView() {
           </div>
 
           {/* CTA After Section */}
-          <div className="text-center mt-12">
-            <a
-              href="#contact"
-              className="inline-flex items-center gap-2 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm px-8 py-3.5 shadow-sm transition-all"
-            >
-              <span>Start Step 01: Request Your Tailored Proposal</span>
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-              </svg>
-            </a>
+          <div className="mt-14 max-w-2xl mx-auto text-center bg-[#f4f8f5] rounded-2xl p-8 border border-slate-200/90">
+            <h3 className="text-xl sm:text-2xl font-bold text-slate-900">
+              Ready to get started?
+            </h3>
+            <p className="text-sm sm:text-base text-slate-600 mt-2 leading-relaxed">
+              You don&apos;t need all the answers. Just tell us what you need, and we&apos;ll help you take it from there.
+            </p>
+            <div className="mt-6">
+              <button
+                type="button"
+                onClick={() => setIsBookingModalOpen(true)}
+                className="inline-flex items-center gap-2 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm px-8 py-3.5 shadow-sm transition-all"
+              >
+                <span>Book Your Free Consultation</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
           </div>
         </div>
       </section>
@@ -852,6 +607,14 @@ export default function HomepageView() {
       <BookingModal
         isOpen={isBookingModalOpen}
         onClose={() => setIsBookingModalOpen(false)}
+      />
+
+      {/* Service Outcome Details Modal */}
+      <ServiceOutcomeModal
+        outcome={activeOutcome}
+        onClose={() => setActiveOutcome(null)}
+        onRequestQuote={handleSelectServiceAndScroll}
+        onBookCall={() => setIsBookingModalOpen(true)}
       />
     </div>
   );
